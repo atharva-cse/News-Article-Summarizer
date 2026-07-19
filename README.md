@@ -16,3 +16,10 @@
 pip install -r requirements.txt
 
 streamlit run app.py
+## 👨‍💻 Author
+
+**Atharva Srivastava**
+
+- B.Tech Computer Science & Engineering
+- GitHub: https://github.com/atharva-cse
+- LinkedIn: https://www.linkedin.com/in/atharva-srivastava-a84714413
