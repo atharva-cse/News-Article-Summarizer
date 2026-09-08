@@ -23,3 +23,4 @@ streamlit run app.py
 - B.Tech Computer Science & Engineering
 - GitHub: https://github.com/atharva-cse
 - LinkedIn: https://www.linkedin.com/in/atharva-srivastava-a84714413
+-Live Demo: https://lnkd.in/dgyhSeq8
